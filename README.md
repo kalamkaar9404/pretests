@@ -235,12 +235,3 @@ git diff lib/loader/ast/module.cpp
 ```
 
 ---
-
-## Documentation
-
-- **COMMANDS.txt** - Quick command reference
-- **EXECUTE_PRETESTS.md** - Simple execution guide
-- **PRETEST2_EXPLANATION.md** - Detailed Pre-test 2 explanation
-- **PRETEST1_SIMPLE.txt** - Simple Pre-test 1 explanation
-- **PRETEST2_OUTPUT.txt** - Pre-test 2 execution output
-- **FINAL_SUMMARY.txt** - Complete summary of both tests
