@@ -6,7 +6,7 @@ This repository contains two pre-tests demonstrating understanding of code execu
 
 ---
 
-## Pre-test 1: Code Trace Analysis
+## Pre-test 1:
 
 ### The Task
 Trace the execution of a loop with a modified array value and show detailed step-by-step calculations.
@@ -73,7 +73,7 @@ Result = 113, I = 9 after 2 iterations
 
 ---
 
-## Pre-test 2: WasmEdge Custom Section Dumper
+## Pre-test 2:
 
 ### The Task
 Modify WasmEdge loader source code to detect and dump custom sections when loading WASM files.
